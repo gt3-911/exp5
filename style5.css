@@ -1,0 +1,89 @@
+.container{
+    width: 90%;
+    margin: auto;
+    overflow: auto;
+    height: fit-content;
+    background-color: rgba(250, 235, 215, 0.726);
+}
+header{
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    overflow: hidden;
+    background-color: grey;
+}
+nav li{
+    float: left;
+    padding: 14px 16px;
+}
+nav li a{
+    text-decoration: none;
+    color: white;
+}
+nav li:hover{
+    background-color: blue;
+
+}
+section{
+    margin: 10px;
+    border: solid 1px black;
+    padding: 10px;
+    width: 68%;
+    float: left;
+}
+article{
+    margin: 20px;
+    padding: 20px;
+    border: solid 1px grey;
+    background-color: rgba(173, 216, 230, 0.5);
+    overflow: auto;
+    margin: 20px;
+}
+
+article img{
+    border-radius: 10px;
+}
+figure{
+    float: left;
+    text-align: center;
+    width: 200px;
+    border-radius: 10px;
+    border: solid 1px black;
+    padding: 5px;
+    font-style: italic;
+}
+footer{
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.479);
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+aside{
+    display: inline-block;
+    margin: 5px;
+    padding: 5px;
+    width: 25%;
+    position: inherit;
+    border: solid 1px black;
+    vertical-align: top;
+}
+footer{
+    margin-top: 10px;
+    width: 89%;
+    margin: auto;
+    height: 30px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+aside img{
+    display: block;
+    margin: auto;
+    width: 80%;
+    border: solid 1px black;
+    border-radius: 10px;
+}
